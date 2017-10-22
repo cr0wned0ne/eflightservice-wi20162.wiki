@@ -17,3 +17,14 @@ To make the system more flexible and robuste, the airline wants to migrate towar
 * Flights will be allocated to a gate at their arrival or departure airport. The allocation is managed by dedicated airport-systems and provided to the systems of the airline.
 * Customers have to check-in  before entering the flight. They can check-in using the check-in-desks at the airport. For the future this should be also possible using a smartphone app.
 * When checking-in at a check-in desk, customers can also check-in their luggage.
+
+## Target System Architecture
+The following diagram shows a possible solution for the given requirements.
+
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/context-map.png?raw=true)
+
+The following diagram shows a mapping of the new services and the business processes they support.
+
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/business-processes.png?raw=true)
+
+### FlightService
