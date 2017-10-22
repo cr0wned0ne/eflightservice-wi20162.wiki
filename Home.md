@@ -1,6 +1,6 @@
 # Purpose
 This repository holds the code for a fictional flight reservation system.
-It is used for educational purposes to learn the insights of distributed systems. The course is given at the "Duale Hochschule Baden-Württemberg" in Ravensburg, Germany.
+It is used for educational purposes to learn the insights of distributed systems and web-programming. The course is given at the "Duale Hochschule Baden-Württemberg" in Ravensburg, Germany.
 
 During the course several code samples will be created and shared in this repository. The students are free to read, download or contribute at any time.
 
