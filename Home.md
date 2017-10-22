@@ -28,3 +28,14 @@ The following diagram shows a mapping of the new services and the business proce
 ![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/business-processes.png?raw=true)
 
 ### FlightService
+The FlightService component handles the flight plan management and is used to add, update, delete and find flights. It supports the two business use cases:
+* Manage Flightplan (create, update, delete)
+* Find Flights (find one, find many)
+
+The FlightService component offers the following interfaces:
+* saveFlight (used to save and update a flight)
+* deleteFlight (used to delete a flight)
+* findFlights (find flights by a defined set of search criteria)
+* getFlight (get a specific flight by its identifier)
+
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/flightservicecomp.png?raw=true)
