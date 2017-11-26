@@ -77,7 +77,10 @@ var loadFlightData = function() {
     request.send();	
 }
 ```
-We can then call the `loadFlights()`function on every page refresh or if a certain button is clicked - for example a refresh button or right after a new flight has been saved. For saving we used jQuery instead of the forms native function to give the `saveFlightButton` an alternative behavior:
+Our function creates a new `XMLHttpRequest` object. We give its `onreadystatechange` event a function, this will be called when the request succeeds. We then can access the response to the request using `request.responseText` and parse it to an array of javascript objects using the native javascript `JSON` function. We then can iterate over the array and access the data of every single flight. In our case we build a html table with it and add a new row for every flight and put the data in.
+We can then call the `loadFlights()`function on every page refresh or if a certain button is clicked - for example a refresh button or right after a new flight has been saved.
+
+For saving we used jQuery instead of the forms native function to give the `saveFlightButton` an alternative behavior:
 ```javascript
 $('#sendFlightButton').click(function(event) {
     event.preventDefault();
@@ -93,3 +96,4 @@ $('#sendFlightButton').click(function(event) {
 });
 ```
 At first we prevent the form from executing its default behavior and sending the data using `event.preventDefault()`. Then we use the jQuery function `$.post` to send the data. This function takes the url as first parameter, the data to send as a second and a callback function that will be executed when the call is done. We reload the data in this case using our `loadFlightData()` function.
+
