@@ -21,11 +21,11 @@ To make the system more flexible and robuste, the airline wants to migrate towar
 ## Target System Architecture
 The following diagram shows a possible solution for the given requirements.
 
-![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/context-map.png?raw=true)
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/docu/images/context-map.png?raw=true)
 
 The following diagram shows a mapping of the new services and the business processes they support.
 
-![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/business-processes.png?raw=true)
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/docu/images/business-processes.png?raw=true)
 
 ### FlightService
 The FlightService component handles the flight plan management and is used to add, update, delete and find flights. It supports the two business use cases:
@@ -38,4 +38,4 @@ The FlightService component offers the following interfaces:
 * findFlights (find flights by a defined set of search criteria)
 * getFlight (get a specific flight by its identifier)
 
-![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/flightservicecomp.png?raw=true)
+![](https://github.com/cr0wned0ne/eflightservice-wi20162/blob/master/docu/images/flightservicecomp.png?raw=true)
